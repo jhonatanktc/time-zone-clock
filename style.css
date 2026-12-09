@@ -39,15 +39,16 @@ body {
 }
 
 #digital-clock {
-    letter-spacing: 1px;
     grid-area: digital;
     place-self: center;
     white-space: pre-wrap;
+    color: #888;
 }
 
 #license-info {
     grid-area: license;
     place-self: center;
+    color: #888;
 }
 
 @media (768px <= width) {
