@@ -87,8 +87,7 @@ const update = function() {
             500 + 240 * -Math.sin((timezone + utcNow.hour + utcNow.minute / 60) * twentyFourthTurn - fourthTurn)
         );
     }
-    digitalClockElm.textContent = utcNow.toString(options) + ' dayOfWeek ' + utcNow.dayOfWeek
-        + '\n' + localNow.toString(options) + ' dayOfWeek ' + localNow.dayOfWeek;
+    digitalClockElm.textContent = utcNow.toString(options) + '\n' + localNow.toString(options);
 };
 
 update();
