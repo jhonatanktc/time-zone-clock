@@ -38,7 +38,7 @@ for (number = 0; number <= 23; number += 1) {
     );
     faceCtx.stroke();
 
-    faceCtx.font = number % 6 === 0 ? '70px "Noto Sans"' : '42px "Noto Sans"';
+    faceCtx.font = (number % 6 === 0 ? '70' : '42') + 'px "Noto Sans", sans-serif';
     faceCtx.fillText(
         number.toString().padStart(2, '0'),
         500 + 400 * Math.cos(number * twentyFourthTurn - fourthTurn),
@@ -53,7 +53,7 @@ handsCtx.lineWidth = 7;
 handsCtx.lineCap = 'round';
 handsCtx.textBaseline = 'middle';
 handsCtx.textAlign = 'center';
-handsCtx.font = '28px "Noto Sans"';
+handsCtx.font = '28px "Noto Sans", sans-serif';
 
 const update = function() {
     handsCtx.clearRect(0, 0, handsElm.width, handsElm.height);
